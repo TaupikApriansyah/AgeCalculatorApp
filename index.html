@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgeCalculatorApp</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-950 text-white px-4 py-8">
+
+  <main class="min-h-[calc(100vh-4rem)] flex items-center justify-center">
+    <section class="w-full max-w-lg bg-white/10 border border-white/10 rounded-3xl p-8 shadow-2xl">
+      <header class="text-center mb-7">
+        <h1 class="text-4xl font-bold">Age Calculator App</h1>
+        <p class="text-slate-400 mt-2">Hitung umur berdasarkan tanggal lahir.</p>
+      </header>
+
+      <label class="block text-slate-300 mb-2">Tanggal Lahir</label>
+      <input id="birthInput" type="date" class="w-full bg-slate-900 border border-white/10 rounded-xl px-4 py-3 outline-none mb-4" />
+
+      <button id="calculateBtn" class="w-full bg-indigo-500 hover:bg-indigo-600 rounded-xl py-3 font-semibold">Hitung Umur</button>
+
+      <section id="resultBox" class="hidden mt-6 bg-slate-950/60 rounded-3xl p-6 text-center">
+        <p class="text-slate-400">Umur kamu</p>
+        <h2 id="ageText" class="text-3xl font-bold mt-2"></h2>
+        <p id="detailText" class="text-slate-300 mt-3"></p>
+      </section>
+    </section>
+  </main>
+
+
+  <div class="fixed bottom-3 right-3 z-50 text-[10px] sm:text-xs text-white/70 bg-black/40 border border-white/10 backdrop-blur-md rounded-xl px-3 py-2 text-right leading-snug">
+    <div>Bikinan Taupik Apriansyah</div>
+    <div>Mahasiswa STMIK MARDIRA INDONESIA</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
